@@ -22,28 +22,20 @@
         }
 
         .hero {
-            background: linear-gradient(135deg, #00A3E0 0%, #0077B6 100%);
-            padding: 80px 20px;
+            background: linear-gradient(135deg, rgba(0, 163, 224, 0.95) 0%, rgba(0, 119, 182, 0.95) 100%), 
+                        url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600&h=900&fit=crop') center/cover;
+            padding: 100px 20px;
             text-align: center;
             color: white;
             position: relative;
             overflow: hidden;
         }
 
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.05)"/></svg>');
-            opacity: 0.3;
-        }
-
         .hero-content {
             position: relative;
             z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
         }
 
         .district-badge {
@@ -89,6 +81,7 @@
             align-items: center;
             margin-bottom: 50px;
             gap: 30px;
+            flex-wrap: wrap;
         }
 
         .section-title {
@@ -125,17 +118,14 @@
 
         .card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 163, 224, 0.25);
         }
 
         .card-image {
             width: 100%;
             height: 250px;
-            background: linear-gradient(135deg, #00A3E0 0%, #48CAE4 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 80px;
-            color: white;
+            background-size: cover;
+            background-position: center;
         }
 
         .card-content {
@@ -247,7 +237,7 @@
         <div class="hero-content">
             <div class="district-badge">DISTRICT 9</div>
             <h1>Your Austin City Limits<br>Survival Guide</h1>
-            <p>Swipe for how to get there, who to see, and where to eat.</p>
+            <p>How to get there, who to see, and where to eat</p>
         </div>
     </div>
 
@@ -260,7 +250,7 @@
             
             <div class="cards-grid">
                 <div class="card">
-                    <div class="card-image">🌮</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Veracruz Tacos</h3>
                         <p class="card-description">A Latina-owned Austin favorite serving authentic Mexican food. Their famous migas taco, made with homemade tortillas, has earned national attention and is a must-try.</p>
@@ -269,7 +259,7 @@
                 </div>
 
                 <div class="card">
-                    <div class="card-image">🤠</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Ranch 616</h3>
                         <p class="card-description">A downtown gem known for bold Texas flavors and Gulf Coast inspiration. It's also the birthplace of the iconic Ranch Water cocktail, a refreshing Austin classic.</p>
@@ -278,7 +268,7 @@
                 </div>
 
                 <div class="card">
-                    <div class="card-image">🍦</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Amy's Ice Cream</h3>
                         <p class="card-description">An Austin institution since 1984, Amy's is loved for its rotating flavors and playful scooping style. Their signature Mexican Vanilla is a local favorite.</p>
@@ -296,7 +286,7 @@
             
             <div class="cards-grid">
                 <div class="card">
-                    <div class="card-image">⚕️</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1587745416684-47953f16f02f?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">EMS Medical Tent</h3>
                         <p class="card-description">Feeling unwell or need medical attention? Visit the EMS tents inside ACL. Trained staff are ready to help with anything from minor injuries to more serious concerns.</p>
@@ -305,7 +295,7 @@
                 </div>
 
                 <div class="card">
-                    <div class="card-image">💧</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1523362628745-0c100150b504?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Hydration Station</h3>
                         <p class="card-description">Stay refreshed throughout the festival. Free water refill stations are located around the grounds, so keep your water bottle handy and drink often to beat the heat.</p>
@@ -314,7 +304,7 @@
                 </div>
 
                 <div class="card">
-                    <div class="card-image">🚨</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1591939717862-32c27aae52d5?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Emergency Numbers</h3>
                         <p class="card-description">In case of serious emergencies, dial 911 immediately. On-site EMS and security are also available at all times to assist with urgent situations.</p>
@@ -332,7 +322,7 @@
             
             <div class="cards-grid">
                 <div class="card">
-                    <div class="card-image">🚗</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Rideshare</h3>
                         <p class="card-description">Ride with Uber or Lyft to ACL. Enter 'Austin City Limits Music Festival' or 'Zilker Park' in the app to be dropped off at the closest festival entrance.</p>
@@ -341,7 +331,7 @@
                 </div>
 
                 <div class="card">
-                    <div class="card-image">🚐</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Festival Shuttle</h3>
                         <p class="card-description">Hop on the free ACL Fest shuttles from Sand Beach Park (Walter Seaholm & Electric Dr). They'll drop you at the Barton Springs West entrance and run daily from 11:30am until close.</p>
@@ -350,7 +340,7 @@
                 </div>
 
                 <div class="card">
-                    <div class="card-image">🚌</div>
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop');"></div>
                     <div class="card-content">
                         <h3 class="card-title">Cap Metro</h3>
                         <p class="card-description">Cap Metro offers several bus routes that operate frequently near Zilker Park. Check out the MetroRapid Route 803 or other options on the Cap Metro website.</p>
@@ -362,7 +352,7 @@
 
         <div class="info-box">
             <h3>Have a safe & amazing ACL!</h3>
-            <p>Remember to stay hydrated, use sunscreen, and look out for each other. District 9 is here to help!</p>
+            <p>Remember to stay hydrated, use sunscreen, and look out for each other.<br>District 9 is here to help!</p>
         </div>
     </div>
 
